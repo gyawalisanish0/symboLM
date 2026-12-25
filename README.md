@@ -1,3 +1,12 @@
+> **Status: Archived / Dead End (2026-12-25)**
+>
+> This repository is archived and no longer actively developed or pitched.
+> Early AI-generated drafts and evaluation scripts overstated results — strict rescoring dropped the headline benchmark from `50.5%` to `3.2%`, and audits found `47` verbatim training/eval overlaps and a `0/100` self-verification rejection rate. Later partial reruns still left the core hypothesis unreliable for me to keep investing time in.
+>
+> Kept public strictly as an honest archive and lesson in verifying AI-assisted research. Do not treat older claims below as validated results.
+
+---
+
 # SymboLM (Version 2.1): Biomimetic Multi-Register Reasoning & Adaptive Symbolic Engine
 
 **Author & Principal Systems Architect:** Sanish Gyawali (Rupandehi, Nepal)  
